@@ -1,0 +1,12 @@
+# Cloudflare Worker secrets and local environment variables
+.dev.vars
+.env
+.env.*
+# Wrangler's internal state and build cache
+.wrangler/
+dist/
+# Logs and debug files
+*.log
+# OS generated files
+.DS_Store
+**/.DS_Store
